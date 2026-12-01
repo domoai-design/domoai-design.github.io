@@ -1,0 +1,47 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/318vd_uhd1odi.js"
+3:I[46912,["$2"],"default"]
+4:I[1384,["$2"],"default"]
+8:"/_next/static/chunks/0s_1mwlawsn2_.js"
+9:"/_next/static/chunks/1atu07xe8hu09.js"
+a:"/_next/static/chunks/3t5a_c5dc95s6.js"
+b:"/_next/static/chunks/2xuk57s00p4m4.js"
+c:"/_next/static/chunks/2h-yk3r_nax9a.js"
+d:"OldVersionBanner"
+e:I[65221,["$2","$8","$9","$a","$b","$c"],"$d"]
+f:I[70328,["$2","$8","$9","$a","$b","$c"],"Sidebar"]
+10:I[28206,["$2","$8","$9","$a","$b","$c"],"Toc"]
+18:"/_next/static/chunks/1elm9b-zdajaa.js"
+19:I[82317,["$2","$8","$9","$a","$b","$c","$18"],"Tag"]
+1f:"ViewportBoundary"
+20:I[96559,["$2"],"$1f"]
+21:"MetadataBoundary"
+22:I[96559,["$2"],"$21"]
+23:"$Sreact.suspense"
+24:I[78936,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2v9xvkzzw385g.css","style"]
+:HL["/_next/static/chunks/179_2-y5725m4.css","style"]
+6:X
+14:X
+14:C
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","header",null,{"className":"flex flex-col gap-3 pb-2","children":[["$","div",null,{"className":"flex flex-col-reverse gap-4 md:flex-row md:items-start md:justify-between","children":[["$","h1",null,{"className":"typo-heading-36-700 text-foreground","children":"更新日志"}],null]}],["$","p",null,{"className":"typo-body-16-400 text-foreground-tertiary","children":"每次发版的改动。点左上角的版本号可以切换到旧版本的网站，旧版本的组件、Token 和安装命令都保持当时的样子。"}],"$undefined"]}],[["$","section","3.0.1",{"className":"flex flex-col gap-3","children":[["$","h2",null,{"id":"v3-0-1","data-toc-label":"v3.0.1","className":"mt-8 scroll-mt-20 typo-heading-24-500 text-foreground","children":["$","span",null,{"className":"flex flex-wrap items-center gap-3","children":["v","3.0.1",["$","$L19",null,{"size":"sm","variant":"soft","color":"accent","children":"最新"}]]}]}],["$","p",null,{"className":"typo-body-12-400 text-foreground-tertiary","children":["2026-12-01"," · DS ","V3.0",null]}],["$L1a"]]}],"$L1b"]],["$L1c"],"$L1d"]}],"p":"$@1e","v":null,"s":"$6"}}]]
+15:[["children",{"s":"changelog","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@16","v":"$14","s":"$6"},"c":"$Q17"}]]
+12:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@13","v":"$14","s":"$6"},"c":"$Q15"}]]
+7:[["children",{"s":"(site)","h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/0s_1mwlawsn2_.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/1atu07xe8hu09.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3t5a_c5dc95s6.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/2xuk57s00p4m4.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/2h-yk3r_nax9a.js","async":true}]],[["$","$Le",null,{}],["$","div",null,{"className":"flex w-full flex-col md:flex-row","children":[["$","$Lf",null,{}],["$","main",null,{"className":"min-w-0 flex-1 px-5 pt-8 pb-24 md:px-10 md:pt-16 xl:px-12","children":["$","div",null,{"className":"mx-auto flex w-full max-w-[860px] flex-col gap-5","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:children:props:children:props:notFound:0:1:props:style","children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":"$0:t:t:d:r:props:children:1:props:children:props:children:props:notFound:0:1:props:children:props:children:1:props:style","children":404}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:children:props:children:props:notFound:0:1:props:children:props:children:2:props:style","children":["$","h2",null,{"style":"$0:t:t:d:r:props:children:1:props:children:props:children:props:notFound:0:1:props:children:props:children:2:props:children:props:style","children":"This page could not be found."}]}]]}]}]],[]]}]}]}],["$","$L10",null,{}]]}]]]}],"p":"$@11","v":null,"s":"$6"},"c":"$Q12"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2v9xvkzzw385g.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/179_2-y5725m4.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/318vd_uhd1odi.js","async":true}]],["$","html",null,{"lang":"zh-CN","className":"dark NzZ7Ta_variable sTc8JG_variable uTNg0a_variable","data-theme":"dark","children":["$","body",null,{"className":"min-h-dvh bg-background text-foreground typo-body-14-400","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]]}],"p":"$@5","v":null,"s":"$6"},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L20",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L22",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$23",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"更新日志 · DomoAI Design System"}],["$","meta","1",{"name":"description","content":"DomoAI Design System V3.0 — tokens & components"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/icon.svg?icon.1s8-v9i8ac_u0.svg","sizes":"any","type":"image/svg+xml"}],["$","$L24","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@25","v":null,"s":"$6"}},"a":"$@26","u":"$@27","b":"5oa0sxTV3nKSkBErvFIVM"}
+28:I[96559,["$2"],"OutletBoundary"]
+1a:["$","div","fixed",{"className":"flex flex-col gap-1","children":[["$","p",null,{"className":"typo-body-14-400 text-foreground-secondary","children":["$","span",null,{"className":"typo-body-14-500 text-foreground","children":"修复"}]}],["$","ul",null,{"className":"flex list-disc flex-col gap-1 pl-5 typo-body-14-400 text-foreground-secondary","children":[["$","li","安装包：@domoai/ui 对 @domoai/icons、@domoai/tokens 改为同版本的 peerDependencies（安装命令不变，三个包一起装），pnpm 10 / 12 和 npm 都能直接安装",{"children":"安装包：@domoai/ui 对 @domoai/icons、@domoai/tokens 改为同版本的 peerDependencies（安装命令不变，三个包一起装），pnpm 10 / 12 和 npm 都能直接安装"}]]}]]}]
+1b:["$","section","3.0.0",{"className":"flex flex-col gap-3","children":[["$","h2",null,{"id":"v3-0-0","data-toc-label":"v3.0.0","className":"mt-8 scroll-mt-20 typo-heading-24-500 text-foreground","children":["$","span",null,{"className":"flex flex-wrap items-center gap-3","children":["v","3.0.0",null]}]}],["$","p",null,{"className":"typo-body-12-400 text-foreground-tertiary","children":["2026-12-01"," · DS ","V3.0",null]}],[["$","div","added",{"className":"flex flex-col gap-1","children":[["$","p",null,{"className":"typo-body-14-400 text-foreground-secondary","children":["$","span",null,{"className":"typo-body-14-500 text-foreground","children":"新增"}]}],["$","ul",null,{"className":"flex list-disc flex-col gap-1 pl-5 typo-body-14-400 text-foreground-secondary","children":[["$","li","组件：Button、Input、Dropdown、Modal、Popover、Toast 等 32 个基础组件，每个组件都有示例、属性表和 Figma 链接",{"children":"组件：Button、Input、Dropdown、Modal、Popover、Toast 等 32 个基础组件，每个组件都有示例、属性表和 Figma 链接"}],["$","li","基础规范：颜色、文字、圆角、阴影、间距 Token，以及全部图标",{"children":"基础规范：颜色、文字、圆角、阴影、间距 Token，以及全部图标"}],["$","li","安装包：@domoai/ui、@domoai/icons、@domoai/tokens 发布在 GitHub Releases",{"children":"安装包：@domoai/ui、@domoai/icons、@domoai/tokens 发布在 GitHub Releases"}],["$","li","给 AI 读的说明：/llms.txt、/llms-full.txt",{"children":"给 AI 读的说明：/llms.txt、/llms-full.txt"}],["$","li","网站：版本切换、更新提示、更新日志",{"children":"网站：版本切换、更新提示、更新日志"}]]}]]}]]]}]
+1c:["$","script","script-0",{"src":"/_next/static/chunks/1elm9b-zdajaa.js","async":true}]
+1d:["$","$L28",null,{"children":["$","$23",null,{"name":"Next.MetadataOutlet","children":"$@29"}]}]
+6:300
+29:null
+27:true
+6:C
+26:0
+16:"$undefined"
+13:"$undefined"
+11:"$undefined"
+5:"$undefined"
+25:"$undefined"
+1e:"$undefined"
