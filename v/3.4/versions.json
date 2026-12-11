@@ -1,0 +1,63 @@
+{
+  "latest": "3.4",
+  "versions": [
+    {
+      "minor": "3.4",
+      "label": "V3.4",
+      "version": "3.4.0",
+      "date": "2026-12-11",
+      "highlights": [
+        "新增动效预设：4 档时长、3 条曲线（standard / enter / exit）、3 种弹簧（snappy / smooth / bouncy），文档站「动效」页可以点播放感受",
+        "组件库接入 Motion：弹簧和布局动画走物理弹簧，打断时保留速度；简单变色继续用 CSS，活动页用 GSAP（registerGsapEases 注册同一套曲线）",
+        "所有组件和 HeroUI 自带的过渡改用预设；设计规范检查会拦下写死的时长和曲线"
+      ],
+      "path": "/"
+    },
+    {
+      "minor": "3.3",
+      "label": "V3.3",
+      "version": "3.3.1",
+      "date": "2026-12-11",
+      "highlights": [
+        "Upload（r2v）三张图标卡的悬停动效按 Web UI 原型还原：悬停哪张，哪张放大 1.15 倍并弹跳，另外两张让位，移开后缓出复原"
+      ],
+      "path": "/v/3.3/"
+    },
+    {
+      "minor": "3.2",
+      "label": "V3.2",
+      "version": "3.2.1",
+      "date": "2026-12-11",
+      "highlights": [
+        "新增多帧模式（Frames to Video）：帧轨道、图片帧、过渡提示词卡片与编辑浮层、添加帧菜单",
+        "新增 CreationModelMenu：模型菜单在模型行下方弹出、与行同宽，最大高度 355 后滚动",
+        "DropdownMenu 支持 maxHeight / offset / matchTriggerWidth"
+      ],
+      "path": "/v/3.2/"
+    },
+    {
+      "minor": "3.1",
+      "label": "V3.1",
+      "version": "3.1.1",
+      "date": "2026-12-11",
+      "highlights": [
+        "新增 CreationPanel 创作面板：15 种生成功能的面板与组成部件，逐个变体与 Figma 像素比对一致",
+        "新增功能切换菜单、参数 / 开关浮层、颜色选择和移动端底部输入条",
+        "TextArea 可占满剩余高度、Upload 可自定义高度，SelectionGroup 支持多列换行"
+      ],
+      "path": "/v/3.1/"
+    },
+    {
+      "minor": "3.0",
+      "label": "V3.0",
+      "version": "3.0.1",
+      "date": "2026-12-01",
+      "highlights": [
+        "首个正式版本：32 个组件、全部 Token 和图标，与 Figma DomoAI Design System V3.0 一致",
+        "其他项目可以直接安装组件包，AI 工具可以读取 /llms.txt 按规范写页面",
+        "网站新增版本切换、更新提示和更新日志"
+      ],
+      "path": "/v/3.0/"
+    }
+  ]
+}
