@@ -1,0 +1,17 @@
+{
+  "latest": "3.0",
+  "versions": [
+    {
+      "minor": "3.0",
+      "label": "V3.0",
+      "version": "3.0.1",
+      "date": "2026-12-01",
+      "highlights": [
+        "首个正式版本：32 个组件、全部 Token 和图标，与 Figma DomoAI Design System V3.0 一致",
+        "其他项目可以直接安装组件包，AI 工具可以读取 /llms.txt 按规范写页面",
+        "网站新增版本切换、更新提示和更新日志"
+      ],
+      "path": "/"
+    }
+  ]
+}
